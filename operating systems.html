@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>operating systems</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #002147;
+            --success-green: #28a745;
+        }
+
+        body {
+            background: linear-gradient(180deg, #ffffff 0%, #003366 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+        }
+
+        /* --- Header Styles --- */
+        .navbar { background: #fff; border-bottom: 1px solid #e0e0e0; padding: 10px 20px; }
+        .nav-link { color: #333 !important; font-weight: 500; }
+        .nav-link.active { border-bottom: 3px solid var(--primary-blue); }
+
+        /* --- Main Container --- */
+        .content-container {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        /* --- Section Styling --- */
+        .section-header {
+            font-size: 1.4rem;
+            font-weight: bold;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        /* --- Activity Cards --- */
+        .activity-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .icon-box {
+            width: 45px; height: 45px; border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+            color: white; font-size: 1.2rem; margin-right: 15px;
+        }
+
+        .bg-quiz { background-color: #e91e63; }
+        .bg-book { background-color: #2196f3; }
+        .bg-announcement { background-color: #ff5722; }
+
+        /* --- Done Button States --- */
+        .btn-status {
+            min-width: 100px;
+            padding: 5px 15px;
+            border-radius: 5px;
+            transition: all 0.3s;
+            background-color: #f8f9fa;
+            color: #333;
+            border: 1px solid #ccc;
+            cursor: pointer;
+        }
+
+        .btn-status.active-done {
+            background-color: var(--success-green) !important;
+            color: white !important;
+            border: none !important;
+        }
+
+        .download-link {
+            text-decoration: none;
+            color: #004a99; /* لون العنوان الأزرق */
+            transition: 0.3s;
+        }
+
+        .download-link:hover {
+            color: #002147;
+            text-decoration: underline; /* يظهر الخط فقط عند الوقوف عليه */
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+        
+        <a class="navbar-brand" href="Home Page.html">
+            <img src="image/lotus-logo_Pages_Header.png" alt="Logo" style="height: 45px;">
+        </a>
+
+        <div class="d-flex align-items-center">
+            <ul class="navbar-nav d-flex flex-row me-auto">
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="Home Page.html">Home</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link px-3 " href="Dashboard.html" >Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 active" href="My Courses.html"  style="border-bottom: 3px solid #002147;">My courses</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<div class="content-container">
+    <h2 class="fw-bold mb-4">operating systems-LEC-FCIT-CSC213-LEC-G(A)</h2>
+
+    <div class="section-wrapper mb-4">
+        <div class="section-header d-flex justify-content-between" data-bs-toggle="collapse" data-bs-target="#generalContent">
+            <span>▼ General</span>
+            <span style="font-size: 0.8rem; color: #004a99;">Collapse all</span>
+        </div>
+
+        <div class="collapse show mt-3" id="generalContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-quiz">☑</div>
+                    <strong>QUIZ-1 GROUP A</strong>
+                </div>
+                <button class="btn-status active-done">✔ Done</button>
+            </div>
+            
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">🌐</div>
+                    <a href="FourthTerm/operating systems--CSC213--/CSC213 OS BOOK.pdf" download="University_Book_2026" class="download-link">
+                        <strong>University Book</strong>
+                    </a>
+                </div>
+                <button class="btn-status active-done">✔ Done</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-wrapper mb-4">
+        <div class="section-header" data-bs-toggle="collapse" data-bs-target="#lecturerContent">
+            <span>▼ Lecture</span>
+        </div>
+
+
+        <div class="collapse show mt-3" id="lecturerContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">📄</div>
+                    <a href="FourthTerm/operating systems--CSC213--/LEC/Lectuer 1.pptx" download="University_Book_2026" class="download-link">
+                        <strong>Lecture 1</strong>
+                    </a>
+                </div>
+                <button class="btn-status">Mark as done</button>
+            </div>
+        </div>
+
+        <div class="collapse show mt-3" id="lecturerContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">📄</div>
+                    <a href="FourthTerm/operating systems--CSC213--/LEC/Lectuer 2.pptx" download="University_Book_2026" class="download-link">
+                        <strong>Lecture 2</strong>
+                    </a>
+                </div>
+                <button class="btn-status">Mark as done</button>
+            </div>
+        </div>
+
+        <div class="collapse show mt-3" id="lecturerContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">📄</div>
+                    <a href="FourthTerm/operating systems--CSC213--/LEC/Lectuer 3.pptx" download="University_Book_2026" class="download-link">
+                        <strong>Lecture 3</strong>
+                    </a>
+                </div>
+                <button class="btn-status">Mark as done</button>
+            </div>
+        </div>
+
+        <div class="collapse show mt-3" id="lecturerContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">📄</div>
+                    <a href="FourthTerm/operating systems--CSC213--/LEC/Lectuer 4.pptx" download="University_Book_2026" class="download-link">
+                        <strong>Lecture 4</strong>
+                    </a>
+                </div>
+                <button class="btn-status">Mark as done</button>
+            </div>
+        </div>
+        
+    </div>
+
+    
+    <div class="section-wrapper mb-4">
+    <div class="section-header" data-bs-toggle="collapse" data-bs-target="#labSection">
+        <span>▼ Section</span>
+    </div>
+
+    <div class="collapse show mt-3" id="labSection">
+        <div class="activity-card">
+            <div class="d-flex align-items-center">
+                <div class="icon-box bg-book">📄</div>
+                <a href="FourthTerm/operating systems--CSC213--/Lab/Lab#1 Operating System.pdf" download class="download-link">
+                    <strong>Section 1</strong>
+                </a>
+            </div>
+            <button class="btn-status">Mark as done</button>
+        </div>
+        </div>
+    </div>
+
+        <div class="collapse show mt-3" id="lecturerContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">📄</div>
+                    <a href="FourthTerm/operating systems--CSC213--/Lab/Lab#2 Operating System.pdf" download="University_Book_2026" class="download-link">
+                        <strong>Section 2</strong>
+                    </a>
+                </div>
+                <button class="btn-status">Mark as done</button>
+            </div>
+        </div>
+
+        <div class="collapse show mt-3" id="lecturerContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">📄</div>
+                    <a href="FourthTerm/operating systems--CSC213--/Lab/Lab#3 Operating System.pdf" download="University_Book_2026" class="download-link">
+                        <strong>Section 3</strong>
+                    </a>
+                </div>
+                <button class="btn-status">Mark as done</button>
+            </div>
+        </div>
+
+        <div class="collapse show mt-3" id="lecturerContent">
+            <div class="activity-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box bg-book">📄</div>
+                    <a href="FourthTerm/operating systems--CSC213--/Lab/Lab#4 Operating System.pdf" download="University_Book_2026" class="download-link">
+                        <strong>Section 4</strong>
+                    </a>
+                </div>
+                <button class="btn-status">Mark as done</button>
+            </div>
+        </div>
+
+    </div>
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // برمجة الأزرار بشكل جماعي
+    document.querySelectorAll('.btn-status').forEach(button => {
+        button.addEventListener('click', function() {
+            this.classList.toggle('active-done');
+            if (this.classList.contains('active-done')) {
+                this.innerHTML = "✔ Done";
+            } else {
+                this.innerHTML = "Mark as done";
+            }
+        });
+    });
+
+    // تغيير السهم عند فتح وإغلاق الأقسام
+    document.querySelectorAll('.collapse').forEach(section => {
+        section.addEventListener('hide.bs.collapse', function () {
+            this.previousElementSibling.querySelector('span').innerText = "▶ " + this.previousElementSibling.querySelector('span').innerText.substring(2);
+        });
+        section.addEventListener('show.bs.collapse', function () {
+            this.previousElementSibling.querySelector('span').innerText = "▼ " + this.previousElementSibling.querySelector('span').innerText.substring(2);
+        });
+    });
+</script>
+
+</body>
+</html>

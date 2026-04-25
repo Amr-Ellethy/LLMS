@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses - Lotus University</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #002147;
+            --text-muted: #6a737b;
+        }
+
+        body {
+            background: linear-gradient(180deg, #ffffff 0%, #003366 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* --- Header --- */
+        .navbar {
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 5px 20px;
+        }
+
+        .navbar-brand img { height: 45px; }
+
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            padding: 15px 10px !important;
+        }
+
+        .nav-link.active {
+            border-bottom: 3px solid var(--primary-blue);
+        }
+
+        /* --- Main Content --- */
+        .courses-wrapper {
+            max-width: 1100px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .filter-section {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .filter-section select, .filter-section input {
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            padding: 8px;
+            color: #495057;
+        }
+
+        /* --- Course Cards --- */
+        .course-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s;
+            height: 100%;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .course-banner {
+            height: 120px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .course-body {
+            padding: 15px;
+        }
+
+        .course-title {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #004a99;
+            margin-bottom: 5px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            height: 40px;
+        }
+
+        .course-dept {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .course-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid #f0f0f0;
+            padding-top: 10px;
+        }
+
+        .dots-menu { cursor: pointer; font-weight: bold; }
+
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+        
+        <a class="navbar-brand" href="Home Page.html">
+            <img src="image/lotus-logo_Pages_Header.png" alt="Logo" style="height: 45px;">
+        </a>
+
+        <div class="d-flex align-items-center">
+            <ul class="navbar-nav d-flex flex-row me-auto">
+                <li class="nav-item">
+                    <a class="nav-link px-3 active" href="My Courses.html"  style="border-bottom: 3px solid #002147;">My courses</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-3 " href="Dashboard.html">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-3" href="Home Page.html">Home</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<div class="container courses-wrapper">
+    <h2 class="fw-bold">My courses</h2>
+    <h5 class="mb-4">Course overview</h5>
+
+    <div class="filter-section">
+        <select style="width: 80px;"><option>All</option></select>
+        <input type="text" placeholder="Search" style="flex-grow: 1;">
+        <select><option>Sort by course name</option></select>
+        <select><option>Card</option></select>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="course-card">
+                <div class="course-banner" style="background-color: #f191b7; background-image: radial-gradient(circle, rgba(255,255,255,0.2) 20%, transparent 20%); background-size: 20px 20px;"></div>
+                <div class="course-body">
+                    <div class="course-title" >
+                        <a href="Algo.html" class="course-link">ALGORITHMS ANALYSYS & DESIGN-LEC-FCIT...</a>
+                    </div>
+                    <div class="course-dept">Faculty of Computers and Infor...</div>
+                    <div class="course-footer">
+                        <span>100% complete</span>
+                        <span class="dots-menu">⋮</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="course-card">
+                <div class="course-banner" style="background-color: #d1d8e0; background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.05) 10px, rgba(0,0,0,0.05) 20px);"></div>
+                <div class="course-body">
+                    <div class="course-title">
+                        <a href="Data structures.html" class="course-link">Data structures-LEC-FCIT-CSC221-LEC-G(A)</a>
+                    </div>
+                    <div class="course-dept">Faculty of Computers and Infor...</div>
+                    <div class="course-footer">
+                        <span>100% complete</span>
+                        <span class="dots-menu">⋮</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="course-card">
+                <div class="course-banner" style="background-color: #f3cc79;"></div>
+                <div class="course-body">
+                    <div class="course-title">
+                        <a href="Bio.html" class="course-link">introduction to bioinformatics</a>
+                    </div>
+                    <div class="course-dept">Faculty of Computers and Infor...</div>
+                    <div class="course-footer">
+                        <span>100% complete</span>
+                        <span class="dots-menu">⋮</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="course-card">
+                <div class="course-banner" style="background-color: #7abaff;"></div>
+                <div class="course-body">
+                    <div class="course-title">
+                        <a href="operating systems.html" class="course-link">operating systems-LEC-FCIT-CSC213-LEC-G(A)</a>
+                    </div>
+                    <div class="course-dept">Faculty of Computers and Infor...</div>
+                    <div class="course-footer">
+                        <span>83% complete</span>
+                        <span class="dots-menu">⋮</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="course-card">
+                <div class="course-banner" style="background-color: #10ac84;"></div>
+                <div class="course-body">
+                    <div class="course-title">
+                        <a href="Probability & Statistics.html" class="course-link">Probability & Statistics-LEC-FCIT-MAT121...</a>
+                    </div>
+                    <div class="course-dept">Faculty of Computers and Infor...</div>
+                    <div class="course-footer">
+                        <span>100% complete</span>
+                        <span class="dots-menu">⋮</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="course-card">
+                <div class="course-banner" style="background-color: #2e86de;"></div>
+                <div class="course-body">
+                    <div class="course-title">
+                        <a href="Web Programming.html" class="course-link">Web Programming-LEC-FCIT-CSC222-LEC-G(A)</a>
+                    </div>
+                    <div class="course-dept">Faculty of Computers and Infor...</div>
+                    <div class="course-footer">
+                        <span>50% complete</span>
+                        <span class="dots-menu">⋮</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
